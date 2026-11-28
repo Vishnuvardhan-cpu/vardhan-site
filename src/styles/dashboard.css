@@ -1,0 +1,202 @@
+/* ManaCity Admin Dashboard */
+
+.mc-welcome {
+  padding: 35px;
+  border: 1px solid #49385f;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #25234b, #44244f, #772d61);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.mc-welcome span {
+  color: #ffb3d0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.mc-welcome h1 {
+  font-size: clamp(22px, 3vw, 32px);
+  margin: 13px 0 9px;
+}
+
+.mc-welcome p {
+  color: #ded3eb;
+  font-size: 13px;
+  margin: 0;
+}
+
+.mc-welcome-icon {
+  width: 95px;
+  height: 95px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 25px;
+  background: #ffffff18;
+  border: 1px solid #ffffff30;
+  font-size: 53px;
+}
+
+.mc-section-title {
+  margin: 32px 0 17px;
+  font-size: 17px;
+}
+
+.mc-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.mc-stat-card {
+  min-width: 0;
+  padding: 21px;
+  text-align: left;
+  color: white;
+  border: 1px solid #293550;
+  border-radius: 16px;
+  background: #131d32;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.mc-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #bd5ba9;
+  background: #1b2640;
+}
+
+.mc-stat-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  color: #ff8bb0;
+  background: #ff709b20;
+  border-radius: 13px;
+  margin-bottom: 17px;
+}
+
+.mc-stat-card strong,
+.mc-stat-card small,
+.mc-stat-card > span {
+  display: block;
+}
+
+.mc-stat-card strong {
+  font-size: 14px;
+}
+
+.mc-stat-card small {
+  color: #929db8;
+  margin-top: 8px;
+  font-size: 11px;
+}
+
+.mc-stat-card > span {
+  color: #ff91b4;
+  font-size: 11px;
+  margin-top: 19px;
+}
+
+.mc-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 17px;
+  margin-top: 22px;
+}
+
+.mc-panel {
+  padding: 23px;
+  border: 1px solid #293550;
+  border-radius: 16px;
+  background: #131d32;
+}
+
+.mc-panel h3 {
+  margin: 0 0 9px;
+  font-size: 16px;
+}
+
+.mc-panel p {
+  color: #929db8;
+  font-size: 12px;
+}
+
+.mc-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.mc-quick-actions button {
+  padding: 11px 15px;
+  color: white;
+  background: #743d88;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.mc-quick-actions button:hover {
+  background: #a64d9b;
+}
+
+.mc-city-panel {
+  color: #ff91b4;
+}
+
+.mc-city-panel span {
+  color: #b7c1d7;
+  font-size: 12px;
+}
+
+.mc-placeholder {
+  text-align: center;
+  padding: 65px 20px;
+  max-width: 650px;
+  margin: 40px auto;
+}
+
+.mc-placeholder .mc-stat-icon {
+  margin: 0 auto 20px;
+}
+
+.mc-placeholder h2 {
+  color: white;
+}
+
+.mc-placeholder > span {
+  color: #ff91b4;
+  font-size: 12px;
+}
+
+@media(max-width:1050px) {
+  .mc-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width:700px) {
+  .mc-welcome {
+    padding: 24px;
+  }
+
+  .mc-welcome-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 35px;
+  }
+
+  .mc-stats,
+  .mc-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,230 @@
+
+.mc-section {
+  width: 100%;
+  padding: 24px;
+  color: #f4f4fc;
+}
+
+.mc-section-heading,
+.mc-data-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.mc-section-heading h2 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.mc-section-heading p {
+  margin: 0;
+  color: #9299b5;
+  font-size: 14px;
+}
+
+.mc-form-card,
+.mc-data-card {
+  padding: 23px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #151c32, #101629);
+}
+
+.mc-form-card h3,
+.mc-data-heading h3 {
+  margin: 0 0 20px;
+  font-size: 18px;
+}
+
+.mc-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #cbd1e5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mc-field-full { grid-column: 1 / -1; }
+
+.mc-field input,
+.mc-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  color: #fff;
+  background: #0c1325;
+  border: 1px solid #303a59;
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+}
+
+.mc-field input:focus,
+.mc-field textarea:focus {
+  border-color: #8b70ff;
+  box-shadow: 0 0 0 3px rgba(139,112,255,.12);
+}
+
+.mc-form-actions,
+.mc-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.mc-primary-btn,
+.mc-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.mc-primary-btn {
+  color: #fff;
+  background: linear-gradient(110deg, #7457f5, #a34df0);
+}
+
+.mc-secondary-btn {
+  color: #dce1f5;
+  background: #252e49;
+  border: 1px solid #394363;
+}
+
+.mc-data-heading h3 { margin: 0; }
+.mc-data-heading span { color: #a6aed0; font-size: 13px; }
+
+.mc-promotion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mc-promotion-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 15px;
+  background: rgba(255,255,255,.035);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 14px;
+}
+
+.mc-promotion-item > img,
+.mc-promotion-placeholder {
+  flex: 0 0 115px;
+  width: 115px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #252e49;
+}
+
+.mc-promotion-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #929bb8;
+  font-size: 12px;
+}
+
+.mc-promotion-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mc-promotion-info h4 {
+  margin: 0 0 7px;
+  font-size: 16px;
+}
+
+.mc-promotion-info p {
+  margin: 0 0 9px;
+  color: #aeb7d1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.mc-promotion-info small {
+  display: block;
+  color: #8e9bbd;
+  font-size: 11px;
+}
+
+.mc-promotion-info a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 9px;
+  color: #b8a9ff;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.mc-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  color: #b9c5ff;
+  background: #273252;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.mc-icon-btn.mc-delete-btn {
+  color: #ff929e;
+  background: rgba(255,75,95,.12);
+}
+
+.mc-empty {
+  padding: 25px;
+  color: #929bb8;
+  text-align: center;
+}
+
+.mc-message {
+  padding: 12px 15px;
+  margin: 12px 0 18px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.mc-message-error {
+  color: #ffb3bd;
+  background: rgba(255,65,90,.12);
+}
+
+.mc-message-success {
+  color: #8ce6bc;
+  background: rgba(40,200,130,.1);
+}
+
+@media (max-width: 700px) {
+  .mc-section { padding: 15px; }
+  .mc-form-grid { grid-template-columns: 1fr; }
+  .mc-promotion-item { align-items: flex-start; flex-wrap: wrap; }
+  .mc-promotion-item > img,
+  .mc-promotion-placeholder { flex-basis: 90px; width: 90px; height: 85px; }
+  .mc-form-card, .mc-data-card { padding: 17px; }
+}
